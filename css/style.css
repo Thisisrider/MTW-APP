@@ -1,0 +1,73 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: 100%;
+    padding: 10px;
+}
+
+header {
+    width: 100%;
+    box-shadow: 0px 2px 0px 0px rgba(196, 194, 194, 0.6);
+}
+
+.header {
+    max-width: 1400px;
+    margin: 20px auto;
+    display: flex;
+    justify-content: center;
+    padding: 0px 20px 16px 20px;
+    gap: 10px;
+    transition: 300ms;
+    color: white;
+}
+
+.header h2 {
+    color: white;
+    text-shadow: -3px -3px 10px rgba(255, 215, 0, 0.5), 3px 3px 10px rgba(255, 215, 0, 0.5);
+    letter-spacing: 1.5px;
+    font-size: clamp(18px, 2vw, 24px);
+}
+
+.row {
+    max-width: 1400px;
+    display: flex;
+    flex-direction: column;
+    margin: auto;
+    gap: 10px;
+}
+
+.card {
+    background-color: blueviolet;
+    padding: 32px 24px;
+    color: white;
+    border-radius: 8px;
+    text-align: center;
+    transition: 400ms;
+}
+
+.card h2 {
+    letter-spacing: clamp(6px, 2vw, 16px);
+    font-size: clamp(24px, 2vw, 32px);
+    transition: 400ms;
+}
+
+.card:hover {
+    background-color: rgb(119, 24, 207);
+
+    h2 {
+        transform: scale(0.99);
+    }
+}
